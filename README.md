@@ -20,7 +20,7 @@ A small showcase for my games, tests and side projects. Pick a card and go. The 
 **Good to know**
 
 - Every project lives in its own repository. This page only links to them.
-- To add a project, add one line to the `KATEGORILER` list in `index.html`.
+- To add a project, add one line to the `P` list in `index.html`.
 
 ## Deutsch
 
@@ -38,7 +38,7 @@ Ein kleines Schaufenster für meine Spiele, Tests und Nebenprojekte. Karte aussu
 **Gut zu wissen**
 
 - Jedes Projekt hat sein eigenes Repository. Diese Seite verlinkt nur darauf.
-- Für ein neues Projekt genügt eine Zeile in der Liste `KATEGORILER` in `index.html`.
+- Für ein neues Projekt genügt eine Zeile in der Liste `P` in `index.html`.
 
 ## Español
 
@@ -56,7 +56,7 @@ Un pequeño escaparate de mis juegos, tests y proyectos personales. Elige una ta
 **Conviene saber**
 
 - Cada proyecto vive en su propio repositorio. Esta página solo los enlaza.
-- Para añadir un proyecto basta una línea en la lista `KATEGORILER` de `index.html`.
+- Para añadir un proyecto basta una línea en la lista `P` de `index.html`.
 
 ## Türkçe
 
@@ -74,10 +74,10 @@ Oyunlarımın, testlerimin ve meraktan yaptığım projelerin küçük vitrini. 
 **Bilmekte fayda var**
 
 - Her proje kendi reposunda durur. Bu sayfa sadece onlara link verir.
-- Yeni proje için `index.html` içindeki `KATEGORILER` listesine bir satır eklemek yeterli.
+- Yeni proje için `index.html` içindeki `P` listesine bir satır eklemek yeterli.
 
 ---
 
-Font: [Sour Gummy](https://fonts.google.com/specimen/Sour+Gummy), SIL Open Font License 1.1
+Fonts: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) and [Newsreader](https://fonts.google.com/specimen/Newsreader), SIL Open Font License 1.1
 
 [Anıl Kuş](https://anilkus.github.io/)
