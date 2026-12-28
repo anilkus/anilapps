@@ -14,6 +14,7 @@ A small showcase for my games, tests and side projects. Pick a card and go. The 
 - Academia: ProFFessorTest, Akademisyen Ortağım
 - Language and speech: Speaking Map
 - Work life: Bugün Motive misin?
+- Careers: Geleceğin Meslekleri (Jobs of the Future)
 - Crypto: Kripto Sinyal
 - A dice button that opens a random project
 
@@ -32,6 +33,7 @@ Ein kleines Schaufenster für meine Spiele, Tests und Nebenprojekte. Karte aussu
 - Wissenschaft: ProFFessorTest, Akademisyen Ortağım
 - Sprache: Speaking Map
 - Arbeitsleben: Bugün Motive misin?
+- Beruf: Geleceğin Meslekleri (Berufe der Zukunft)
 - Krypto: Kripto Sinyal
 - Ein Würfel, der ein zufälliges Projekt öffnet
 
@@ -50,6 +52,7 @@ Un pequeño escaparate de mis juegos, tests y proyectos personales. Elige una ta
 - Mundo académico: ProFFessorTest, Akademisyen Ortağım
 - Lengua y voz: Speaking Map
 - Vida laboral: Bugün Motive misin?
+- Profesiones: Geleceğin Meslekleri (Profesiones del futuro)
 - Cripto: Kripto Sinyal
 - Un dado que abre un proyecto al azar
 
@@ -68,6 +71,7 @@ Oyunlarımın, testlerimin ve meraktan yaptığım projelerin küçük vitrini. 
 - Akademi: ProFFessorTest, Akademisyen Ortağım
 - Dil ve ses: Speaking Map
 - İş hayatı: Bugün Motive misin?
+- Kariyer: Geleceğin Meslekleri
 - Kripto: Kripto Sinyal
 - Rastgele bir proje açan zar
 
