@@ -78,6 +78,6 @@ Oyunlarımın, testlerimin ve meraktan yaptığım projelerin küçük vitrini. 
 
 ---
 
-Fonts: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) and [Newsreader](https://fonts.google.com/specimen/Newsreader), SIL Open Font License 1.1
+Font: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), SIL Open Font License 1.1
 
 [Anıl Kuş](https://anilkus.github.io/)
