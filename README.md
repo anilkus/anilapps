@@ -6,7 +6,7 @@
 
 ## English
 
-A small showcase for my games, tests and side projects. Pick a card and go. The page is in Turkish.
+A small showcase for my games, tests and side projects. Pick a card and go. The page is in Turkish and English; the language you choose carries over to the apps that support it.
 
 **Features**
 
@@ -24,7 +24,7 @@ A small showcase for my games, tests and side projects. Pick a card and go. The 
 
 ## Deutsch
 
-Ein kleines Schaufenster für meine Spiele, Tests und Nebenprojekte. Karte aussuchen und los. Die Seite ist auf Türkisch.
+Ein kleines Schaufenster für meine Spiele, Tests und Nebenprojekte. Karte aussuchen und los. Die Seite gibt es auf Türkisch und Englisch; die gewählte Sprache gilt auch in den Apps, die sie unterstützen.
 
 **Funktionen**
 
@@ -42,7 +42,7 @@ Ein kleines Schaufenster für meine Spiele, Tests und Nebenprojekte. Karte aussu
 
 ## Español
 
-Un pequeño escaparate de mis juegos, tests y proyectos personales. Elige una tarjeta y entra. La página está en turco.
+Un pequeño escaparate de mis juegos, tests y proyectos personales. Elige una tarjeta y entra. La página está en turco e inglés; el idioma elegido se mantiene en las aplicaciones que lo admiten.
 
 **Funciones**
 
@@ -60,7 +60,7 @@ Un pequeño escaparate de mis juegos, tests y proyectos personales. Elige una ta
 
 ## Türkçe
 
-Oyunlarımın, testlerimin ve meraktan yaptığım projelerin küçük vitrini. Bir kart seç, gir.
+Oyunlarımın, testlerimin ve meraktan yaptığım projelerin küçük vitrini. Bir kart seç, gir. Sayfa Türkçe ve İngilizce; seçtiğin dil, destekleyen uygulamalarda da geçerli olur.
 
 **Özellikler**
 
